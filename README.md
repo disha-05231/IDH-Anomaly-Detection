@@ -1,4 +1,21 @@
 # AI-Based Early Warning System for Predicting Intradialytic Hypotension
+## Academic Notice
+
+This repository contains the implementation of our Final Year Engineering Project developed as part of the B.E. Artificial Intelligence & Data Science program.
+
+The project is published for academic evaluation and professional portfolio purposes only.
+
+Unauthorized copying, redistribution, commercial use, or submission of this work as academic coursework without permission from all project members is prohibited.
+## Project Team
+
+- Disha R
+- Sriyaa S
+- Vishal Dhanda
+- Naresh
+
+Institution: Nitte Meenakshi Institute of Technology (NMIT)
+
+Academic Year: 2025–2026
 
 ## Overview
 
@@ -284,4 +301,10 @@ The completed system aims to continuously collect physiological parameters direc
 This Phase-1 prototype validates the feasibility of the proposed anomaly-based monitoring framework and serves as the foundation for future real-time deployment.
 
 ---
+## Copyright
 
+© 2026 Project Team. All Rights Reserved.
+
+This project is the intellectual work of the above project team.
+
+No part of this repository may be copied, modified, redistributed, or submitted as academic work without permission from the project team.
